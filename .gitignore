@@ -1,0 +1,6 @@
+eda_output/
+__pycache__/
+*.pyc
+.venv/
+.eda-venv/
+.claude/settings.local.json

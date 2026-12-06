@@ -1,0 +1,11 @@
+{
+  "name": "aman-plugins",
+  "owner": { "name": "Aman Bansal" },
+  "plugins": [
+    {
+      "name": "eda-analyzer",
+      "source": "./eda-analyzer",
+      "description": "Analyze a dataset and run exploratory data analysis (EDA) on CSV, Excel, JSON, or Parquet files, with a findings report and charts."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "eda-analyzer",
+  "version": "0.1.0",
+  "description": "Analyze a dataset and run exploratory data analysis (EDA) on CSV, Excel, JSON, or Parquet files, with a findings report and charts.",
+  "author": { "name": "Aman Bansal" },
+  "keywords": ["eda", "data-analysis", "pandas", "data-quality"]
+}
